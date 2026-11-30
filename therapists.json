@@ -1057,15 +1057,15 @@
     },
     "utilization": {
       "expectedSessionsPerWeek": 22,
-      "sessionsLast7d": 18,
-      "utilizationPct": 81.8,
-      "intakeGuidance": "balanced",
-      "utilization30dPct": 80.6,
+      "sessionsLast7d": 21,
+      "utilizationPct": 95.5,
+      "intakeGuidance": "self_pay_priority",
+      "utilization30dPct": 94.4,
       "pitch": {
-        "color": "green",
-        "text": "Self-pay $150 (SS $125 if needed)"
+        "color": "orange",
+        "text": "No new insurance · self-pay $150"
       },
-      "lastUpdated": "2026-10-28T16:38:41.866Z"
+      "lastUpdated": "2026-11-30T13:12:08.156Z"
     }
   },
   {
