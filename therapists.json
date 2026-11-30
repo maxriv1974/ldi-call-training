@@ -1150,12 +1150,12 @@
       "sessionsLast7d": 12,
       "utilizationPct": 60,
       "intakeGuidance": "insurance_ok",
-      "utilization30dPct": 61.8,
+      "utilization30dPct": 64.2,
       "pitch": {
         "color": "red",
         "text": "Hold — no new clients"
       },
-      "lastUpdated": "2026-10-28T16:38:31.154Z"
+      "lastUpdated": "2026-11-30T13:11:58.886Z"
     }
   },
   {
