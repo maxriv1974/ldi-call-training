@@ -1057,15 +1057,15 @@
     },
     "utilization": {
       "expectedSessionsPerWeek": 22,
-      "sessionsLast7d": 25,
-      "utilizationPct": 113.6,
-      "intakeGuidance": "at_capacity",
-      "utilization30dPct": 97.6,
+      "sessionsLast7d": 19,
+      "utilizationPct": 86.4,
+      "intakeGuidance": "balanced",
+      "utilization30dPct": 94.4,
       "pitch": {
         "color": "orange",
         "text": "No new insurance · self-pay $150"
       },
-      "lastUpdated": "2026-12-07T12:49:14.892Z"
+      "lastUpdated": "2026-12-28T12:46:38.845Z"
     }
   },
   {
