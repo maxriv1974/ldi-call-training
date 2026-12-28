@@ -672,15 +672,15 @@
     },
     "utilization": {
       "expectedSessionsPerWeek": 15,
-      "sessionsLast7d": 8,
-      "utilizationPct": 53.3,
+      "sessionsLast7d": 5,
+      "utilizationPct": 33.3,
       "intakeGuidance": "insurance_ok",
-      "utilization30dPct": 45.1,
+      "utilization30dPct": 42,
       "pitch": {
         "color": "red",
         "text": "Hold — no new clients"
       },
-      "lastUpdated": "2026-12-07T12:49:20.262Z"
+      "lastUpdated": "2026-12-28T12:46:43.805Z"
     }
   },
   {
