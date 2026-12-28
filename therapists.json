@@ -773,15 +773,15 @@
     },
     "utilization": {
       "expectedSessionsPerWeek": 25,
-      "sessionsLast7d": 20,
-      "utilizationPct": 80,
-      "intakeGuidance": "balanced",
-      "utilization30dPct": 64.4,
+      "sessionsLast7d": 14,
+      "utilizationPct": 56,
+      "intakeGuidance": "insurance_ok",
+      "utilization30dPct": 70.9,
       "pitch": {
         "color": "green",
         "text": "Insurance OK · self-pay $150"
       },
-      "lastUpdated": "2026-12-07T12:48:58.875Z"
+      "lastUpdated": "2026-12-28T12:46:25.566Z"
     }
   },
   {
