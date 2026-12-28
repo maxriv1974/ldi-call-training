@@ -320,15 +320,15 @@
     "billingMethods": {},
     "utilization": {
       "expectedSessionsPerWeek": 15,
-      "sessionsLast7d": 5,
-      "utilizationPct": 33.3,
+      "sessionsLast7d": 0,
+      "utilizationPct": 0,
       "intakeGuidance": "insurance_ok",
-      "utilization30dPct": 32.7,
+      "utilization30dPct": 15.6,
       "pitch": {
         "color": "red",
         "text": "Hold — no new clients"
       },
-      "lastUpdated": "2026-12-07T12:49:11.187Z"
+      "lastUpdated": "2026-12-28T12:46:35.319Z"
     }
   },
   {
