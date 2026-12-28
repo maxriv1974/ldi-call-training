@@ -74,15 +74,15 @@
     "billingMethods": {},
     "utilization": {
       "expectedSessionsPerWeek": 15,
-      "sessionsLast7d": 16,
-      "utilizationPct": 106.7,
-      "intakeGuidance": "at_capacity",
-      "utilization30dPct": 79.3,
+      "sessionsLast7d": 1,
+      "utilizationPct": 6.7,
+      "intakeGuidance": "insurance_ok",
+      "utilization30dPct": 66.9,
       "pitch": {
         "color": "green",
         "text": "Insurance OK · self-pay $400"
       },
-      "lastUpdated": "2026-12-07T12:49:06.905Z"
+      "lastUpdated": "2026-12-28T12:46:32.089Z"
     }
   },
   {
