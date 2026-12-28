@@ -1344,15 +1344,15 @@
     "pqEmail": "",
     "utilization": {
       "expectedSessionsPerWeek": 25,
-      "sessionsLast7d": 21,
-      "utilizationPct": 84,
-      "intakeGuidance": "balanced",
+      "sessionsLast7d": 14,
+      "utilizationPct": 56,
+      "intakeGuidance": "insurance_ok",
       "utilization30dPct": 73.7,
       "pitch": {
         "color": "green",
         "text": "Insurance OK · self-pay $200 (SS $175 if needed)"
       },
-      "lastUpdated": "2026-12-07T12:49:16.700Z"
+      "lastUpdated": "2026-12-28T12:46:40.330Z"
     }
   }
 ]
